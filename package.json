@@ -1,0 +1,12 @@
+{
+  "name": "smart-cart-db-migrate",
+  "version": "1.0.0",
+  "description": "Database migration service for Smart Cart",
+  "main": "migrate.js",
+  "scripts": {
+    "start": "node migrate.js"
+  },
+  "dependencies": {
+    "pg": "^8.11.3"
+  }
+}
